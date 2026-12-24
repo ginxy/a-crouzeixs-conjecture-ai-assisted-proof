@@ -1,6 +1,6 @@
 # a-crouzeixs-conjecture-ai-assisted-proof
 
-Lean 4 + Mathlib formalization [Partial (8 verified, 5 open)]: please run a proof for the crouzeixs conjecture and then see if it covers with what has been posted online.
+Partial Lean 4 (v4.37.1) formalization of Crouzeix’s conjecture, with verified normal-operator and affine cases, numerical range estimates, and cyclic restriction lemmas. The general bound remains unproved.
 
 > [!NOTE]
 > **Verification Status: Partial Progress** — `8` declaration(s) verified by Lean `4.37.1`, `1` proof draft(s) included, and `5` open goal(s) documented below.
@@ -17,27 +17,16 @@ Follow-up: go ahead and do it, you have a lean editor, start running the foraliz
 
 ## What Has Been Achieved
 
-Partial Lean 4 (v4.37.1) formalization establishing 8 Lean-verified declarations and 1 included proof draft, with 5 remaining subgoals documented as open obligations.
+Crouzeix’s conjecture asserts that for a linear operator $A$ on a finite-dimensional complex inner product space and a complex polynomial $p$, if $|p(z)| \le M$ throughout the numerical range $W(A)$, with $M \ge 0$, then $\|p(A)\| \le 2M$.
 
-### Lean-Verified Results
-- **`spectrum_in_numerical_range`** (*Lemma*): Checked by Lean 4.
-- **`norm_le_twice_numerical_bound`** (*Lemma*): Checked by Lean 4.
-- **`aux_crouzeix_submodule_pow_apply`** (*Lemma*): Checked by Lean 4.
-- **`aux_crouzeix_submodule_aeval_add_apply`** (*Lemma*): Checked by Lean 4.
-- **`crouzeix_submodule_numerical_bound`** (*Lemma*): Checked by Lean 4.
-- **`crouzeix_cyclic_restriction_exists`** (*Lemma*): Checked by Lean 4.
-- **`crouzeix_normal_bound`** (*Special case*): Checked by Lean 4.
-- **`crouzeix_affine_bound`** (*Special case*): Checked by Lean 4.
+**Machine-checked in Lean 4 (8 declarations)**
+- Proved spectral inclusion $\sigma(A) \subseteq W(A)$ in finite dimensions and the general numerical radius estimate $\|T\| \le 2w(T)$.
+- Proved the stronger bound $\|p(A)\| \le M$ for finite-dimensional normal operators and the bound $\|aA+bI\| \le 2M$ for affine functions, the latter without a finite-dimensional assumption.
+- Constructed cyclic invariant restrictions, proved that they inherit the numerical range bound, and verified compatibility with operator powers and the addition step for polynomial evaluation.
 
-### Included Proof Drafts (Pending Clean Recheck)
-- **`crouzeix_affine_polynomial`** (*case*): Proof term included; run `lake build` to verify.
+**Uncompiled draft** — `crouzeix_affine_polynomial` reformulates the verified affine operator estimate using polynomial evaluation. This declaration has not been checked by Lean.
 
-### Remaining Open Goals
-- **`aux_crouzeix_submodule_aeval_monomial_apply`** (*lemma*): Formal statement specified; proof still open.
-- **`crouzeix_submodule_aeval_apply`** (*lemma*): Formal statement specified; proof still open.
-- **`crouzeix_bound_of_normal_or_affine`** (*lemma*): Formal statement specified; proof still open.
-- **`crouzeix_reduce_to_cyclic_nonnormal`** (*lemma*): Formal statement specified; proof still open.
-- **`crouzeix_general`** (*target*): Formal statement specified; proof still open.
+**Remaining open goals** — Prove restriction compatibility for monomials and arbitrary polynomials, combine the normal and affine cases, establish the conditional reduction to cyclic nonnormal operators with non-affine polynomials, and prove the general bound `crouzeix_general`. The full conjecture remains unverified in this development, and correspondence with the [referenced preprint](https://arxiv.org/abs/2608.23691) has not been established.
 
 ## Exported Declarations (`FormalProof/Proofs.lean`)
 
