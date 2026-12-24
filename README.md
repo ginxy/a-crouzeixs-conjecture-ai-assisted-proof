@@ -1,6 +1,6 @@
 # a-crouzeixs-conjecture-ai-assisted-proof
 
-Lean 4 + Mathlib formalization [Partial (2 verified, 5 open)]: please run a proof for the crouzeixs conjecture and then see if it covers with what has been posted online.
+Lean 4 + Mathlib formalization [Partial (8 verified, 5 open)]: please run a proof for the crouzeixs conjecture and then see if it covers with what has been posted online.
 
 > [!NOTE]
 > **Verification Status: Partial Progress** — `8` declaration(s) verified by Lean `4.37.1`, `1` proof draft(s) included, and `5` open goal(s) documented below.
@@ -17,19 +17,19 @@ Follow-up: go ahead and do it, you have a lean editor, start running the foraliz
 
 ## What Has Been Achieved
 
-Partial Lean 4 (v4.37.1) formalization establishing 2 Lean-verified declarations and 7 included proof drafts, with 5 remaining subgoals documented as open obligations.
+Partial Lean 4 (v4.37.1) formalization establishing 8 Lean-verified declarations and 1 included proof draft, with 5 remaining subgoals documented as open obligations.
 
 ### Lean-Verified Results
 - **`spectrum_in_numerical_range`** (*Lemma*): Checked by Lean 4.
 - **`norm_le_twice_numerical_bound`** (*Lemma*): Checked by Lean 4.
+- **`aux_crouzeix_submodule_pow_apply`** (*Lemma*): Checked by Lean 4.
+- **`aux_crouzeix_submodule_aeval_add_apply`** (*Lemma*): Checked by Lean 4.
+- **`crouzeix_submodule_numerical_bound`** (*Lemma*): Checked by Lean 4.
+- **`crouzeix_cyclic_restriction_exists`** (*Lemma*): Checked by Lean 4.
+- **`crouzeix_normal_bound`** (*Special case*): Checked by Lean 4.
+- **`crouzeix_affine_bound`** (*Special case*): Checked by Lean 4.
 
 ### Included Proof Drafts (Pending Clean Recheck)
-- **`aux_crouzeix_submodule_pow_apply`** (*lemma*): Proof term included; run `lake build` to verify.
-- **`aux_crouzeix_submodule_aeval_add_apply`** (*lemma*): Proof term included; run `lake build` to verify.
-- **`crouzeix_submodule_numerical_bound`** (*lemma*): Proof term included; run `lake build` to verify.
-- **`crouzeix_cyclic_restriction_exists`** (*lemma*): Proof term included; run `lake build` to verify.
-- **`crouzeix_normal_bound`** (*case*): Proof term included; run `lake build` to verify.
-- **`crouzeix_affine_bound`** (*case*): Proof term included; run `lake build` to verify.
 - **`crouzeix_affine_polynomial`** (*case*): Proof term included; run `lake build` to verify.
 
 ### Remaining Open Goals
